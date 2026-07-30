@@ -29,4 +29,5 @@
   - Label 종류
 <img width="266" height="564" alt="image" src="https://github.com/user-attachments/assets/2114423a-2646-42c5-a8aa-43a71f725735" />
 <br>
+
 **Development**: 관련 이슈
