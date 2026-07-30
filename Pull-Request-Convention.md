@@ -22,8 +22,11 @@
 
 # 사이드바
 **Reviewers**: 같은 포지션 팀원 선택
+<br>
 **Assignees**: 본인 선택
+<br>
 **Labels**: PR의 주제에 맞는 Label 선택
   - Label 종류
 <img width="266" height="564" alt="image" src="https://github.com/user-attachments/assets/2114423a-2646-42c5-a8aa-43a71f725735" />
+<br>
 **Development**: 관련 이슈
